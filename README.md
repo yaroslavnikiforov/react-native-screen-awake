@@ -2,7 +2,7 @@
 
 A lightweight React Native native module that prevents the screen from sleeping on iOS and Android.
 
-Compatible with both the Old Architecture and the New Architecture (TurboModules).
+On Android, the module supports both the Old Architecture and the New Architecture (TurboModules). On iOS, it works only with the New Architecture.
 
 ## Installation
 
@@ -25,17 +25,17 @@ cd ios && pod install
 ## Usage
 
 ```js
-import { activate, deactivate } from 'react-native-screen-awake'
-import { useEffect } from 'react'
+import { activate, deactivate } from 'react-native-screen-awake';
+import { useEffect } from 'react';
 
 export function MyScreen() {
   useEffect(() => {
-    activate()
+    activate();
 
-    return () => deactivate()
-  }, [])
+    return () => deactivate();
+  }, []);
 
-  return null
+  return null;
 }
 ```
 
