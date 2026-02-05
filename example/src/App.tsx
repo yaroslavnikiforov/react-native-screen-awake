@@ -1,12 +1,12 @@
-import { Text, View, StyleSheet } from 'react-native';
-import { multiply } from 'react-native-screen-awake';
-
-const result = multiply(3, 7);
+import { View, StyleSheet, Button } from 'react-native';
+import { activate, deactivate } from 'react-native-screen-awake';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Result: {result}</Text>
+      <Button onPress={() => activate()} title="Activate" />
+
+      <Button onPress={() => deactivate()} title="Deactivate" />
     </View>
   );
 }

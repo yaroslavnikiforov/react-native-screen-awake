@@ -1,5 +1,9 @@
 import ScreenAwake from './NativeScreenAwake';
 
-export function multiply(a: number, b: number): number {
-  return ScreenAwake.multiply(a, b);
+export function activate(): void {
+  return ScreenAwake.activate();
+}
+
+export function deactivate(): void {
+  return ScreenAwake.deactivate();
 }

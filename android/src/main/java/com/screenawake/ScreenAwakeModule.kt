@@ -1,5 +1,6 @@
 package com.screenawake
 
+import android.view.WindowManager
 import com.facebook.react.bridge.ReactApplicationContext
 import com.facebook.react.module.annotations.ReactModule
 
@@ -7,14 +8,20 @@ import com.facebook.react.module.annotations.ReactModule
 class ScreenAwakeModule(reactContext: ReactApplicationContext) :
   NativeScreenAwakeSpec(reactContext) {
 
-  override fun getName(): String {
-    return NAME
+  override fun getName(): String = NAME
+
+  override fun activate() {
+    val activity = currentActivity ?: return
+    activity.runOnUiThread {
+      activity.window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+    }
   }
 
-  // Example method
-  // See https://reactnative.dev/docs/native-modules-android
-  override fun multiply(a: Double, b: Double): Double {
-    return a * b
+  override fun deactivate() {
+    val activity = currentActivity ?: return
+    activity.runOnUiThread {
+      activity.window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+    }
   }
 
   companion object {
