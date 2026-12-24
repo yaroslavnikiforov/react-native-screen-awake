@@ -62,6 +62,7 @@
   },
   "homepage": "https://github.com/strollerapp/react-native-screen-awake#readme",
   "publishConfig": {
+    "access": "public",
     "registry": "https://registry.npmjs.org/"
   },
   "devDependencies": {
