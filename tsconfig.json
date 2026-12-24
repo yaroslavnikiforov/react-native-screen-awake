@@ -2,7 +2,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "paths": {
-      "react-native-screen-awake": ["./src/index"]
+      "@strollerapp/react-native-screen-awake": ["./src/index"]
     },
     "allowUnreachableCode": false,
     "allowUnusedLabels": false,

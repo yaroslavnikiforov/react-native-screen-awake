@@ -1,5 +1,5 @@
 {
-  "name": "react-native-screen-awake",
+  "name": "@strollerapp/react-native-screen-awake",
   "version": "0.1.1",
   "description": "A lightweight React Native native module that prevents the screen from sleeping on iOS and Android.",
   "main": "./lib/module/index.js",
@@ -53,14 +53,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yaroslavnikiforov/react-native-screen-awake.git"
+    "url": "git+https://github.com/strollerapp/react-native-screen-awake.git"
   },
   "author": "yaroslavnikiforov <yaroslav.nikiforov.93@gmail.com> (https://github.com/yaroslavnikiforov)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/yaroslavnikiforov/react-native-screen-awake/issues"
+    "url": "https://github.com/strollerapp/react-native-screen-awake/issues"
   },
-  "homepage": "https://github.com/yaroslavnikiforov/react-native-screen-awake#readme",
+  "homepage": "https://github.com/strollerapp/react-native-screen-awake#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

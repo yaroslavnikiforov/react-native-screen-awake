@@ -7,13 +7,13 @@ On Android, the module supports both the Old Architecture and the New Architectu
 ## Installation
 
 ```sh
-npm install react-native-screen-awake
+npm install @strollerapp/react-native-screen-awake
 ```
 
 or
 
 ```sh
-yarn install react-native-screen-awake
+yarn add @strollerapp/react-native-screen-awake
 ```
 
 then
@@ -25,7 +25,7 @@ cd ios && pod install
 ## Usage
 
 ```js
-import { activate, deactivate } from 'react-native-screen-awake';
+import { activate, deactivate } from '@strollerapp/react-native-screen-awake';
 import { useEffect } from 'react';
 
 export function MyScreen() {

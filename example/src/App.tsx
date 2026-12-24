@@ -1,5 +1,5 @@
 import { View, StyleSheet, Button } from 'react-native';
-import { activate, deactivate } from 'react-native-screen-awake';
+import { activate, deactivate } from '@strollerapp/react-native-screen-awake';
 
 export default function App() {
   return (
