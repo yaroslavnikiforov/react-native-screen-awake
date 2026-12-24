@@ -1,6 +1,6 @@
 {
   "name": "@strollerapp/react-native-screen-awake",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "A lightweight React Native native module that prevents the screen from sleeping on iOS and Android.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
